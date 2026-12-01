@@ -52,7 +52,7 @@ python reproduce.py
 python export_training_data.py
 ```
 
-识别评价覆盖6种配置、3个种子和1,200件零件，共21,600份预测。结果写入 `results/reproduced/`，论文表格位于 `results/paper/`。Fig. 3使用六份训练日志，CSV保留287行实际训练与验证记录。
+识别评价覆盖6种配置、3个种子和1,200件零件，共21,600份预测。结果写入 `results/reproduced/`，论文表格位于 `results/paper/`。Fig. 4使用六份训练日志，CSV保留287行实际训练与验证记录。
 
 ## 下载完整数据
 
@@ -63,4 +63,4 @@ python verify.py
 
 大文件从GitHub Releases下载，`assets.json`记录其来源、大小及SHA-256。可使用 `--group training`、`--group test`、`--group engineering` 或 `--group models` 选择内容；`--anonymous`用于不读取任何凭据的公开下载。
 
-固定论文版本：[paper-v1.4-20261111](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.4-20261111)。数据划分、目录结构、评价方法及第三方软件信息见[英文说明](README.md)和 `docs/`。
+固定论文版本：[paper-v1.5-20261201](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.5-20261201)。数据划分、目录结构、评价方法及第三方软件信息见[英文说明](README.md)和 `docs/`。

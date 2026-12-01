@@ -1,10 +1,10 @@
-"""Export the six recorded histories for the author's single Fig. 3 image."""
+"""Export the six recorded histories for the author's single Fig. 4 image."""
 from pathlib import Path
 import argparse,csv,hashlib,json
 ROOT=Path(__file__).resolve().parent
 
 def main():
-    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,default=ROOT/'results/reproduced/fig3_data.csv')
+    p=argparse.ArgumentParser(description=__doc__);p.add_argument('--output',type=Path,default=ROOT/'results/reproduced/fig4_data.csv')
     a=p.parse_args();rows=[]
     index=json.loads((ROOT/'data/training_curves/index.json').read_text())
     for branch in ('R','Q'):

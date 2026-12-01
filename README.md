@@ -58,7 +58,7 @@ python export_training_data.py
 
 `reproduce.py` reconstructs the recognition, engineering and language-model tables from the supplied per-part and per-task records. The recognition evaluation includes **21,600 predictions** from six configurations, three seeds and 1,200 test parts. Generated tables are written to `results/reproduced/`; the paper tables are provided in `results/paper/`.
 
-`export_training_data.py` exports the six training and validation histories used in Fig. 3. The CSV contains 287 recorded epochs across the R/Q branches and three seeds.
+`export_training_data.py` exports the six training and validation histories used in Fig. 4. The CSV contains 287 recorded epochs across the R/Q branches and three seeds.
 
 ## Download data and checkpoints
 
@@ -69,7 +69,7 @@ python verify.py
 
 Large files are distributed through GitHub Releases. `assets.json` specifies each file's release, download name, size and SHA-256 checksum. The downloader places files in the expected directories and verifies their integrity. Use `--group training`, `--group test`, `--group engineering` or `--group models` to download a subset; `--anonymous` explicitly downloads public assets without credentials.
 
-The fixed paper package is [paper-v1.4-20261111](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.4-20261111).
+The fixed paper package is [paper-v1.5-20261201](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.5-20261201).
 
 ## Repository structure
 
@@ -83,7 +83,7 @@ The fixed paper package is [paper-v1.4-20261111](https://github.com/xw6668888-co
 | `data/language/` | Object-based operation plans and the engineering demonstration records |
 | `data/qwen_unified/` | Three language-model configurations, 39 tasks, API records and engineering outputs |
 | `direct_execution/` | Shared CAD/CAE executor for the language-model comparison |
-| `figures/`, `data/training_curves/` | Paper figures, training histories and Fig. 3 source data |
+| `figures/`, `data/training_curves/` | Paper figures, training histories and Fig. 4 source data |
 | `results/paper/` | Paper tables and per-task results |
 
 ## Documentation

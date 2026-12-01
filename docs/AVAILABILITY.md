@@ -3,7 +3,7 @@
 The repository provides the BiRel-FO implementation, STEP-FO18 data and annotations, pretrained models, training histories, evaluation records, and CAD/CAE examples supporting the paper.
 
 - Repository: https://github.com/xw6668888-code/topocae-agent
-- Fixed paper package: https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.4-20261111
+- Fixed paper package: https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.5-20261201
 - Dataset and checkpoint layout: [DATA.md](DATA.md)
 - Installation and reproduction commands: [REPRODUCTION.md](REPRODUCTION.md)
 

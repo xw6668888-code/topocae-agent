@@ -80,4 +80,4 @@ python fetch_assets.py --group models
 python export_training_data.py
 ```
 
-The last command exports the six R/Q training histories for Fig. 3. The release's main reproduction commands evaluate saved predictions, run pretrained recognition and replay CAD/CAE applications. File checks and completed inference, CAD and ODB validation records are provided in `VALIDATION.json`.
+The last command exports the six R/Q training histories for Fig. 4. The release's main reproduction commands evaluate saved predictions, run pretrained recognition and replay CAD/CAE applications. File checks and completed inference, CAD and ODB validation records are provided in `VALIDATION.json`.

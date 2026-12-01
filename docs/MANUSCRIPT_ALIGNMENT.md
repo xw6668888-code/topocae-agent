@@ -1,6 +1,6 @@
 # Paper-to-package correspondence
 
-The package accompanies *BiRel-FO: Engineering geometric feature object recognition for CAD editing and CAE modeling*. The manuscript identity is recorded in `MANUSCRIPT_SOURCE.json`.
+The package accompanies *BiRel-FO: Engineering geometric feature object recognition for CAD editing and CAE modeling*. The manuscript used for the November table checks is identified in `MANUSCRIPT_SOURCE.json`; the current author-supplied figure set is identified in `figures/INDEX.json`.
 
 ## Recognition experiments
 
@@ -12,6 +12,6 @@ The application records support 182 recognized instances, 13/13 target selection
 
 ## Figures
 
-`figures/` contains the eight paper figures. The six recorded training histories and their 287-row CSV provide the data for Fig. 3. Display seeds 1, 2 and 3 correspond to random seeds 20260720, 20260719 and 20260718. Fig. 3(d) shows the 33-epoch Q/20260720 history. Fig. 6(a) shows the Bearing Housing radius edit from R4 to R3.
+`figures/` contains Figs. 1–7 and Figs. A.1–A.2, synchronized from the author exports on 1 December 2026. The overview is Fig. 1, the feature taxonomy is Fig. 2, and the recognition architecture is Fig. 3. Training curves are Fig. 4; the six recorded histories and their 287-row CSV are provided under `data/training_curves/`. Display seeds 1, 2 and 3 correspond to random seeds 20260720, 20260719 and 20260718. Fig. 4(d) shows the 33-epoch Q/20260720 history. The CAD/CAE workflow, engineering parts and representative applications appear in Figs. 5–7. Fig. 7(a) shows the Bearing Housing radius edit from R4 to R3. Appendix Figs. A.1 and A.2 show all six CAD edits and seven CAE examples.
 
 Figure file identities are listed in `figures/INDEX.json`; dataset, checkpoint and result-file identities are recorded in the package manifests.

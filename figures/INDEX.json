@@ -1,110 +1,153 @@
 {
-  "source": "Author supplied final exports, 2026-11-11",
+  "source": "Author-supplied manuscript figure exports, synchronized 2026-12-01",
+  "date": "2026-12-01",
   "figures": [
     {
-      "path": "figures/fig1.tif",
-      "sha256": "6a1631abb0b33e1f0d4c812a74bdd3dd6551a8d29fc9669f81fd3e1dffbff6bd",
-      "bytes": 9354682,
+      "path": "figures/fig1.jpg",
+      "figure": "Fig. 1",
+      "description": "Overview of feature-object-assisted CAD/CAE tasks",
+      "source_filename": "fig1.JPG",
+      "sha256": "0966c1ba8c01e732c72cd036a27fd83dc7a543b01387d152554aeaa9a4f2e8ac",
+      "bytes": 1131529,
       "pixels": [
-        12401,
-        7474
+        5052,
+        2125
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        600,
+        600
       ]
     },
     {
-      "path": "figures/fig2.tif",
-      "sha256": "25119a1dd98e14ccfcc26721825a8675fe74dfb83f71aa18d88a87349bf20f09",
-      "bytes": 7890592,
+      "path": "figures/fig2.jpg",
+      "figure": "Fig. 2",
+      "description": "Base bodies and engineering feature taxonomy",
+      "source_filename": "fig2.JPG",
+      "sha256": "ed637f60f78b2a78ab985ea0dca8ac88fca0086f37d3b0393fa8654d9743605b",
+      "bytes": 3441033,
       "pixels": [
-        13027,
-        6423
+        12353,
+        7338
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
       ]
     },
     {
-      "path": "figures/fig3.tif",
-      "sha256": "880ba244560932d7160bc1d60404e1b03c1a3fc4fac19677cdea58567ca86588",
-      "bytes": 3546440,
+      "path": "figures/fig3.jpg",
+      "figure": "Fig. 3",
+      "description": "BiRel-FO recognition architecture",
+      "source_filename": "fig3.JPG",
+      "sha256": "797b33ef5e8a33bf73fb77706518774609ffd751c7300b3ae2f640c5bf243e11",
+      "bytes": 5514889,
       "pixels": [
-        9498,
-        5678
+        12769,
+        6440
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
       ]
     },
     {
-      "path": "figures/fig4.tif",
-      "sha256": "7532b5f287875cdc40a30c2e81662f2a0c7e116a6b6015076ffd853afaaf818f",
-      "bytes": 5908160,
+      "path": "figures/fig4.jpg",
+      "figure": "Fig. 4",
+      "description": "R/Q training and validation loss histories",
+      "source_filename": "fig4.JPG",
+      "sha256": "485f4d23550ef071c0a1f8a9d7a259750e5782cd9506c622665979287ddd5b4d",
+      "bytes": 2319356,
       "pixels": [
-        12154,
-        3619
+        9506,
+        5682
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
       ]
     },
     {
-      "path": "figures/fig5.tif",
-      "sha256": "e7051081538885f1e6edbd264ef7081532d81e84f8e2471287b4f6d7b1ee6807",
-      "bytes": 8741506,
+      "path": "figures/fig5.jpg",
+      "figure": "Fig. 5",
+      "description": "Feature recognition and language planning workflow",
+      "source_filename": "fig5.JPG",
+      "sha256": "9412376c70fe619799576b7a2e61266ec0c8ffce2b34c8b55221ffbfb22714ce",
+      "bytes": 2507098,
       "pixels": [
-        11260,
-        6805
+        12118,
+        3605
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
       ]
     },
     {
-      "path": "figures/fig6.tif",
-      "sha256": "d3352adb1cfa181bd83e10bbc51dd6d828284bcc10a496fb3918ccafda3d36fb",
-      "bytes": 9393292,
+      "path": "figures/fig6.jpg",
+      "figure": "Fig. 6",
+      "description": "Thirteen engineering parts",
+      "source_filename": "fig6.JPG",
+      "sha256": "e3b76b748e1ee05e00399b1ac4d1e8882c0d51b87c3bd87200af9a64f5251d08",
+      "bytes": 2909879,
       "pixels": [
-        9498,
-        4491
+        11239,
+        6521
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
       ]
     },
     {
-      "path": "figures/fig7.tif",
-      "sha256": "32c60262d5f198bb2dc59a72baaf7d2980bf73c6cd7d404e0e1fa6115df418a7",
-      "bytes": 8181666,
+      "path": "figures/fig7.jpg",
+      "figure": "Fig. 7",
+      "description": "CAD editing and CAE application examples",
+      "source_filename": "fig7.jpg",
+      "sha256": "98878cf8a4347946e5b0bf50587878402605c6ed257e261652faab46dd4c4723",
+      "bytes": 1256306,
       "pixels": [
-        12964,
-        4919
+        5763,
+        2732
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        600,
+        600
       ]
     },
     {
-      "path": "figures/fig8.tif",
-      "sha256": "78d598d44065c4193c32248d8ad88cc0f33d0bdb362e1bbcdb9dadadf452a667",
-      "bytes": 27776790,
+      "path": "figures/fig_a1.jpg",
+      "figure": "Fig. A.1",
+      "description": "Six CAD editing examples",
+      "source_filename": "Fig.A.1.JPG",
+      "sha256": "3915a207bfefdca30e38d680a38b0f9f7cbf8625113f2050bee0b2d3931bb52e",
+      "bytes": 2811851,
       "pixels": [
-        12307,
-        6351
+        12941,
+        4874
       ],
       "dpi": [
-        1000.0,
-        1000.0
+        1000,
+        1000
+      ]
+    },
+    {
+      "path": "figures/fig_a2.jpg",
+      "figure": "Fig. A.2",
+      "description": "Seven CAE modeling and analysis examples",
+      "source_filename": "Fig.A.2.JPG",
+      "sha256": "48f56b2d2825582f9708b783ed8a8a10fd2536ecbf36f0c31123c83ef0f33335",
+      "bytes": 6507057,
+      "pixels": [
+        12248,
+        6340
+      ],
+      "dpi": [
+        1000,
+        1000
       ]
     }
   ],
+  "training_curve_data": "data/training_curves/fig4_data.csv",
+  "training_curve_panel_mapping": "data/training_curves/fig4_panel_mapping.json",
   "drawing_notes": "../docs/MANUSCRIPT_ALIGNMENT.md"
 }

@@ -275,8 +275,7 @@
   ],
   "acceptance_boundary_checks": 4,
   "training_history_rows": 287,
-  "current_figure_images": 8,
-  "Fig3_image_count": 1,
+  "current_figure_images": 9,
   "frozen_engine_unchanged": true,
   "large_assets": {
     "count": 37,
@@ -349,5 +348,16 @@
     "large_assets_verified": 37,
     "relative_markdown_links_verified": 25,
     "model_code_and_results_unchanged": true
+  },
+  "training_curve_figure": "Fig. 4",
+  "training_curve_image_count": 1,
+  "figure_update": {
+    "date": "2026-12-01",
+    "release": "paper-v1.5-20261201",
+    "source_images_byte_verified": 9,
+    "scope": "Author-supplied figures and figure/data references",
+    "training_rows": 287,
+    "training_values_unchanged": true,
+    "prior_execution_validation_date": "2026-11-11"
   }
 }
