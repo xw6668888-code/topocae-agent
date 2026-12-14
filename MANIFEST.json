@@ -1,6 +1,6 @@
 {
   "schema": "topocae_paper_artifact_v1",
-  "date": "2026-12-01",
+  "date": "2026-12-14",
   "files": [
     {
       "path": ".gitattributes",
@@ -15,12 +15,12 @@
     {
       "path": "README.md",
       "bytes": 6080,
-      "sha256": "c8602991f8c11633de4ccc1a58811544264710f2153dbb5e2e375a8825586b60"
+      "sha256": "7e0790d804018d4fb67a00226641d3ce2ac9e75236cf57d0d9b3cd1d22101110"
     },
     {
       "path": "README.zh-CN.md",
       "bytes": 3350,
-      "sha256": "241d99d5aaa8a60654ed9abee69234727df2d9854757aaaa9262f61226f77355"
+      "sha256": "0ce5f90983937cc30b5e7f595c8ff6c781590b16994ff1a271614b5b04c76df2"
     },
     {
       "path": "THIRD_PARTY.md",
@@ -29,8 +29,8 @@
     },
     {
       "path": "VALIDATION.json",
-      "bytes": 10553,
-      "sha256": "1dcb33c7034e44594d698185d723829dd52c34a2d8ffff6314d370ee4ad925cf"
+      "bytes": 10512,
+      "sha256": "759beee39d32c08c3ab0b83697a6b893f67afe6693b5526fd8a03bde7a3d341d"
     },
     {
       "path": "assets.json",
@@ -9490,7 +9490,7 @@
     {
       "path": "docs/AVAILABILITY.md",
       "bytes": 1437,
-      "sha256": "6847465556c4358ec39d5dd51854abb957fe89711946bf2e23d7126452b0c824"
+      "sha256": "a2d581433a2c63d9faa0e09c451e4d3f07e58cb1937f4e8df4439d6bfaa969c1"
     },
     {
       "path": "docs/DATA.md",
@@ -9504,18 +9504,18 @@
     },
     {
       "path": "docs/MANUSCRIPT_ALIGNMENT.md",
-      "bytes": 1929,
-      "sha256": "54c0372fdc2f1050da519b15ae8cdf270987fcf30ae8480a687fd4f25ea4146f"
+      "bytes": 1906,
+      "sha256": "e8d72e61eedc2c35f2fe19b76c75807a84ffddde153c560765556d2681cd6d7d"
     },
     {
       "path": "docs/MANUSCRIPT_SOURCE.json",
-      "bytes": 376,
-      "sha256": "0218d0c5366681af6b2a5d32e9d0687e8c70eeb238d2cb366a19e8a80c02fcc5"
+      "bytes": 358,
+      "sha256": "5a9c9b82b5abfdb83f45db922ebe2d538135ceaa4e6fd98a85b7ac296cfbd069"
     },
     {
       "path": "docs/PAPER_RESULTS.md",
-      "bytes": 2365,
-      "sha256": "f4c72dce6c3a55823e927ad86ad07cf3acd909d86b83d9be91350e370e193528"
+      "bytes": 2348,
+      "sha256": "7d1a8c899dc4372f6e2fde5db821c2b7e3310f70a3859c864404ffcc0f97c0bf"
     },
     {
       "path": "docs/REPRODUCTION.md",
@@ -9539,28 +9539,28 @@
     },
     {
       "path": "figures/INDEX.json",
-      "bytes": 3967,
-      "sha256": "1edada05bb23fc6d5c7bee33bbcc6580fea947bc49c2dc0dd80257ae434ddcd1"
+      "bytes": 3950,
+      "sha256": "5ea1db442098012d51e57047af6e4d5a011bebd70a4af0f773446b100bc5286d"
     },
     {
       "path": "figures/README.md",
-      "bytes": 1786,
-      "sha256": "84e47bf7ea1bcf721e78a36d2cfbdd862f8698687c50053f9cba504c04fbe679"
+      "bytes": 1778,
+      "sha256": "fa510eb32d040ce8154329e10e53edb67b15b283dae7cf8dfe912a3359b3ec3d"
     },
     {
       "path": "figures/fig1.jpg",
-      "bytes": 1131529,
-      "sha256": "0966c1ba8c01e732c72cd036a27fd83dc7a543b01387d152554aeaa9a4f2e8ac"
+      "bytes": 1115143,
+      "sha256": "36a815e7290369b3c55a782abb357871c5dbf29f6e925455e949ece3bef650d0"
     },
     {
       "path": "figures/fig2.jpg",
-      "bytes": 3441033,
-      "sha256": "ed637f60f78b2a78ab985ea0dca8ac88fca0086f37d3b0393fa8654d9743605b"
+      "bytes": 2780202,
+      "sha256": "eed5216f9d048895825b426c77f642cfc684f989ff32a1ec26dfdbfbffabcb79"
     },
     {
       "path": "figures/fig3.jpg",
-      "bytes": 5514889,
-      "sha256": "797b33ef5e8a33bf73fb77706518774609ffd751c7300b3ae2f640c5bf243e11"
+      "bytes": 3441033,
+      "sha256": "ed637f60f78b2a78ab985ea0dca8ac88fca0086f37d3b0393fa8654d9743605b"
     },
     {
       "path": "figures/fig4.jpg",
@@ -9583,12 +9583,12 @@
       "sha256": "98878cf8a4347946e5b0bf50587878402605c6ed257e261652faab46dd4c4723"
     },
     {
-      "path": "figures/fig_a1.jpg",
+      "path": "figures/fig8.jpg",
       "bytes": 2811851,
       "sha256": "3915a207bfefdca30e38d680a38b0f9f7cbf8625113f2050bee0b2d3931bb52e"
     },
     {
-      "path": "figures/fig_a2.jpg",
+      "path": "figures/fig9.jpg",
       "bytes": 6507057,
       "sha256": "48f56b2d2825582f9708b783ed8a8a10fd2536ecbf36f0c31123c83ef0f33335"
     },

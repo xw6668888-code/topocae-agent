@@ -69,7 +69,7 @@ python verify.py
 
 Large files are distributed through GitHub Releases. `assets.json` specifies each file's release, download name, size and SHA-256 checksum. The downloader places files in the expected directories and verifies their integrity. Use `--group training`, `--group test`, `--group engineering` or `--group models` to download a subset; `--anonymous` explicitly downloads public assets without credentials.
 
-The fixed paper package is [paper-v1.5-20261201](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.5-20261201).
+The fixed paper package is [paper-v1.6-20261214](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.6-20261214).
 
 ## Repository structure
 

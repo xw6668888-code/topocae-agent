@@ -352,10 +352,10 @@
   "training_curve_figure": "Fig. 4",
   "training_curve_image_count": 1,
   "figure_update": {
-    "date": "2026-12-01",
-    "release": "paper-v1.5-20261201",
+    "date": "2026-12-14",
+    "release": "paper-v1.6-20261214",
     "source_images_byte_verified": 9,
-    "scope": "Author-supplied figures and figure/data references",
+    "scope": "Figs. 1-9",
     "training_rows": 287,
     "training_values_unchanged": true,
     "prior_execution_validation_date": "2026-11-11"

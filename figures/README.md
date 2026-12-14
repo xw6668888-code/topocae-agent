@@ -5,14 +5,14 @@ This directory contains the seven main-text figures and two appendix figures sup
 | Figure | Contents |
 | --- | --- |
 | Fig. 1 | [Overview of feature-object-assisted CAD/CAE tasks](fig1.jpg) |
-| Fig. 2 | [Base bodies and engineering feature taxonomy](fig2.jpg) |
-| Fig. 3 | [BiRel-FO recognition architecture](fig3.jpg) |
+| Fig. 2 | [BiRel-FO recognition architecture](fig2.jpg) |
+| Fig. 3 | [Base bodies and engineering feature taxonomy](fig3.jpg) |
 | Fig. 4 | [R/Q training and validation loss histories](fig4.jpg) |
 | Fig. 5 | [Feature recognition and language planning workflow](fig5.jpg) |
 | Fig. 6 | [Thirteen engineering parts](fig6.jpg) |
 | Fig. 7 | [CAD editing and CAE application examples](fig7.jpg) |
-| Fig. A.1 | [Six CAD editing examples](fig_a1.jpg) |
-| Fig. A.2 | [Seven CAE modeling and analysis examples](fig_a2.jpg) |
+| Fig. 8 | [Six CAD editing examples](fig8.jpg) |
+| Fig. 9 | [Seven CAE modeling and analysis examples](fig9.jpg) |
 
 ## Training curves
 

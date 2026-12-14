@@ -63,4 +63,4 @@ python verify.py
 
 大文件从GitHub Releases下载，`assets.json`记录其来源、大小及SHA-256。可使用 `--group training`、`--group test`、`--group engineering` 或 `--group models` 选择内容；`--anonymous`用于不读取任何凭据的公开下载。
 
-固定论文版本：[paper-v1.5-20261201](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.5-20261201)。数据划分、目录结构、评价方法及第三方软件信息见[英文说明](README.md)和 `docs/`。
+固定论文版本：[paper-v1.6-20261214](https://github.com/xw6668888-code/topocae-agent/releases/tag/paper-v1.6-20261214)。数据划分、目录结构、评价方法及第三方软件信息见[英文说明](README.md)和 `docs/`。
